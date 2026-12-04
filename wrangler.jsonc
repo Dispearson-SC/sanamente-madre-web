@@ -1,0 +1,11 @@
+{
+  // Static site served by Workers Static Assets. Cloudflare's Git integration runs
+  // `npx wrangler deploy` on every push to main.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sanamente-madre-web",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
