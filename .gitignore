@@ -1,0 +1,21 @@
+# checker output
+.taste-skill/
+shots/
+node_modules/
+
+# the design kit: ship only what the page loads
+assets/*
+!assets/system.css
+!assets/system.js
+!assets/motion/
+!assets/ui/
+!assets/layout/
+assets/layout/*
+!assets/layout/layout.css
+!assets/layout/layout.js
+!assets/moments/
+assets/moments/*
+!assets/moments/moments.js
+!assets/moments/lib.js
+!assets/moments/word-highlight/
+assets/moments/word-highlight/demo.html

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanamente Madre: crianza con firmeza y ternura para mamás de peques de 2 a 6 años</title>
+<meta name="description" content="Videos y guías prácticas para poner límites sin gritos y sin ceder. Somos Sanamente Madre y enseñamos el Método CALMA, en 5 pasos.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sanamente Madre · No perfecta: presente.">
+<meta property="og:description" content="Crianza con firmeza y ternura para mamás de peques de 2 a 6 años.">
+<meta property="og:image" content="img/portada.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<meta name="theme-color" content="#f6efe6">
+<!-- <link rel="canonical" href="https://sanamentemadre.com/"> once the domain is registered -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="fonts/Nunito-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face { font-family: "Nunito"; src: url("fonts/Nunito-VariableFont_wght.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+</style>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f6efe6; --p-surface: #fffdf9; --p-ink: #3e2c23; --p-muted: #7a6658;
+  --p-accent: #c8643b; --p-accent-ink: #111111; --p-action: #c8643b; --p-action-ink: #111111;
+  --p-inv-bg: #3e2c23; --p-inv-surface: #49382f; --p-inv-ink: #f6efe6; --p-inv-muted: #b2a59c;
+  --p-inv-accent: #f6efe6; --p-inv-accent-ink: #3e2c23; --p-inv-action: #f6efe6; --p-inv-action-ink: #3e2c23;
+  --font-display: "Nunito", system-ui, sans-serif;
+  --font-text: "Nunito", system-ui, sans-serif;
+  /* brand guide (08-identidad/guia-visual.md): headings in Nunito 800-900 */
+  --display-weight: 800;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.03em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+  .nav__logo img { height: 40px; width: auto; display: block; }
+  @media (max-width: 639px) { .nav__logo img { height: 32px; } }
+  .hero__media { background: #ebdac5; }
+  .frame--art { background: #f6efe6; }
+  .frame--art .frame__img { object-fit: contain; }
+  @media (max-width: 1023px) { #metodo .frame.frame--fill { height: auto !important; min-height: 0; aspect-ratio: 4 / 3; } }
+  .steps .rows__name b { display: inline-grid; place-items: center; width: 2em; height: 2em; margin-right: .6em; border-radius: 50%; font-weight: 900; }
+  .l-c { background: #c8643b; color: #111; } .l-a { background: #8fa98a; color: #3e2c23; } .l-l { background: #e3b341; color: #3e2c23; }
+  .l-m { background: #3e2c23; color: #f6efe6; } .l-a2 { background: #c9a27e; color: #3e2c23; }
+  #que-hacemos .panel { --p-h: 300px; }
+  #que-hacemos .panel .frame__img { object-fit: cover; }
+  @media (max-width: 639px) { #que-hacemos .panel { --p-h: 220px; } }
+  @media (max-width: 1023px) { #metodo .frame--fill { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-6); } }
+  @media (max-width: 420px) { .nav__actions { display: none; } .closing .btn--wide { white-space: normal; } }
+  .voice { list-style: none; padding: 0; display: grid; gap: var(--s-4); }
+  .voice li { padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<!-- type: service (a parenting brand that teaches: short videos and guides); brand art in place of photographs,
+     because the brand manual forbids photographs of children and the visual guide fixes a flat 2D style
+     deal: hero split (the brand's own family illustration), nav nav-split, close close-type, footer footer-dark,
+     rhythm dark-band, buttons arrow, mark: the client's own logo
+     moments: word-highlight on the brand promise (#promesa) -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Ir al contenido</a>
+    <a class="nav__logo" href="#top"><img src="img/logo-horizontal-color.svg" alt="Sanamente Madre" width="180" height="40"></a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#quienes">Quiénes somos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#que-hacemos">Qué hacemos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#metodo">El método</a></div>
+      <div class="nav__item"><a class="nav__link" href="#creemos">En qué creemos</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://www.instagram.com/sanamentemadre/" rel="noopener">Seguir en Instagram</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menú">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-6">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Para mamás de peques de 2 a 6 años</p>
+        <h1 id="hero-h">Crianza con firmeza y ternura</h1>
+        <p class="hero__lead">Somos Sanamente Madre. Hacemos videos cortos y guías prácticas para poner límites sin gritos y sin ceder, con 5 pasos que sí caben en un día normal.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="https://www.instagram.com/sanamentemadre/" rel="noopener">Seguir en Instagram<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#quienes">Conoce a Ale</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="img/scene-hero.svg" alt="Ale con sus peques Leo y Emi, sonriendo, en el estilo ilustrado de Sanamente Madre" style="--ly-pos: 50% 70%" fetchpriority="high" width="1000" height="1200">
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="quienes" style="--h: 1" aria-labelledby="quienes-h">
+    <div class="wrap grid grid--middle">
+      <div class="span-6 stack-5">
+        <div class="section-head"><h2 id="quienes-h">Quiénes somos</h2></div>
+        <p class="t-lead">Sanamente Madre es un proyecto de crianza para mamás que gritan más de lo que quisieran y quieren otra forma.</p>
+        <p>Nuestra voz es Ale, un personaje animado: la amiga que sabe del tema. No es psicóloga ni una persona real. Explica lo que dice la investigación sin juicio, con frases que se pueden decir en la vida real. Leo y Emi, sus peques, protagonizan las escenas.</p>
+        <p>Cada afirmación lleva su fuente. Lo que no se pudo verificar, se quitó.</p>
+      </div>
+      <div class="frame frame--photo frame--art span-6 start-7" style="aspect-ratio: 4 / 3">
+        <img class="frame__img" src="img/scene-familia.svg" alt="Ale de pie junto a Leo y Emi, con un pato y un dinosaurio de juguete" loading="lazy" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="que-hacemos" style="--h: 1; --hm: 2" aria-labelledby="que-hacemos-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="que-hacemos-h">Qué hacemos. <span class="muted">Tres formatos, un mismo método.</span></h2></div>
+      <div class="grid">
+        <a class="card card--row card--open span-4" href="https://www.tiktok.com/@sanamentemadre" rel="noopener">
+          <div class="panel"><img class="frame__img" src="img/scene-marca.svg" alt="Ale tranquila frente a Leo en pleno berrinche" loading="lazy" width="1200" height="900"></div>
+          <h3>Un video al día</h3>
+          <p>Una situación real, como el berrinche en el súper, y una frase para decir hoy.</p>
+        </a>
+        <article class="card card--row card--open span-4">
+          <div class="panel"><img class="frame__img" src="img/portada.png" alt="Portada de la guía Criar sin gritar y sin ceder" loading="lazy" width="1600" height="2560" style="object-position: 50% 40%"></div>
+          <h3>La guía Criar sin gritar</h3>
+          <p>El Método CALMA explicado paso a paso, con la ciencia detrás de cada consejo.</p>
+        </article>
+        <article class="card card--row card--open span-4">
+          <div class="panel"><img class="frame__img" src="img/scene-conecta.svg" alt="Ale juega en el piso con Leo entre bloques de colores" loading="lazy" width="1200" height="900"></div>
+          <h3>Cuaderno y tarjetas</h3>
+          <p>Seis semanas de práctica, unos minutos al día, para imprimir y pegar en el refri.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="metodo" style="--h: 1; --hm: 2" aria-labelledby="metodo-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="metodo-h">El Método CALMA. <span class="muted">Primero la relación; al final, el límite.</span></h2></div>
+      <div class="grid grid--top fill" data-peek>
+        <ul class="rows steps span-6">
+          <li data-peek-to="c" tabindex="0"><span class="rows__name"><b class="l-c" aria-hidden="true">C</b>Conecta</span><p>10 minutos al día de juego que dirige tu peque.</p></li>
+          <li data-peek-to="a" tabindex="0"><span class="rows__name"><b class="l-a" aria-hidden="true">A</b>Autorregúlate</span><p>Primero respiras tú. Tu calma es la primera herramienta.</p></li>
+          <li data-peek-to="l" tabindex="0"><span class="rows__name"><b class="l-l" aria-hidden="true">L</b>Lee su emoción</span><p>Nómbrala y acompáñala. Validar no es aprobar.</p></li>
+          <li data-peek-to="m" tabindex="0"><span class="rows__name"><b class="l-m" aria-hidden="true">M</b>Marca el límite</span><p>Firme con el límite, suave con la persona.</p></li>
+          <li data-peek-to="r" tabindex="0"><span class="rows__name"><b class="l-a2" aria-hidden="true">A</b>Arregla</span><p>No tienes que ser perfecta, tienes que volver.</p></li>
+        </ul>
+        <div class="frame frame--photo frame--fill frame--art span-6 start-7">
+          <img class="frame__img" data-peek-for="c" src="img/scene-arregla.svg" alt="Ale y Leo sonríen juntos con corazones alrededor" width="1200" height="900">
+          <img class="frame__img" data-peek-for="a" src="img/scene-autorregulate.svg" alt="Ale de pie con los ojos cerrados, respirando con una taza en la mano" width="1200" height="900" hidden>
+          <img class="frame__img" data-peek-for="l" src="img/scene-lee.svg" alt="Ale con la mano en el pecho escucha a Leo, que está triste" width="1200" height="900" hidden>
+          <img class="frame__img" data-peek-for="m" src="img/scene-marca.svg" alt="Ale tranquila frente a Leo en pleno berrinche" width="1200" height="900" hidden>
+          <img class="frame__img" data-peek-for="r" src="img/scene-conecta.svg" alt="Ale y Leo vuelven a jugar juntos en el piso" width="1200" height="900" hidden>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="promesa" data-moment="word-highlight" aria-label="Nuestra promesa">
+    <div class="wrap">
+      <p class="t-label">Nuestra promesa</p>
+      <p class="mo-wh__text">Que ninguna madre tenga que elegir entre poner límites y ser cariñosa. Firmeza y ternura al mismo tiempo: sin gritos, sin culpa y <strong>sin ceder</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="creemos" style="--h: 1" aria-labelledby="creemos-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5 stack-6"><div class="section-head"><h2 id="creemos-h">En qué creemos</h2><p>Nuestro manifiesto, en seis frases.</p></div>
+        <div class="frame frame--photo frame--art" style="aspect-ratio: 4 / 3"><img class="frame__img" src="img/scene-autorregulate.svg" alt="Ale respira con calma con su taza en la mano" loading="lazy" width="1200" height="900"></div></div>
+      <ol class="voice span-6 start-7">
+        <li>No existe la madre perfecta. Existe la madre que repara.</li>
+        <li>La firmeza y el cariño no compiten: se necesitan.</li>
+        <li>Los berrinches no son manipulación: son un cerebro en desarrollo pidiendo ayuda.</li>
+        <li>Cuidarte no es egoísmo: es parte de la crianza.</li>
+        <li>La conducta es la punta del iceberg. Debajo hay una necesidad.</li>
+        <li>El golpe, el grito y la humillación no educan: asustan.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Un video al día para criar con calma</h2>
+        <p>No perfecta: presente.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://www.instagram.com/sanamentemadre/" rel="noopener">Seguir en Instagram<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-5 stack-4">
+          <a class="nav__logo" href="#top"><img src="img/logo-horizontal-color.svg" alt="Sanamente Madre" width="180" height="40"></a>
+          <p class="footer__lede">Crianza con firmeza y ternura para mamás de peques de 2 a 6 años.</p>
+        </div>
+        <div class="span-3 start-7 footer__col"><h3>La marca</h3><ul><li><a href="#quienes">Quiénes somos</a></li><li><a href="#que-hacemos">Qué hacemos</a></li><li><a href="#metodo">El método</a></li></ul></div>
+        <div class="span-3 start-10 footer__col"><h3>Síguenos</h3><ul><li><a href="https://www.instagram.com/sanamentemadre/" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@sanamentemadre" rel="noopener">TikTok</a></li></ul></div>
+      </div>
+      <p class="t-small muted" style="margin-top: var(--s-7)">Contenido educativo y divulgativo; no es terapia ni consejo médico o psicológico. Ale es un personaje animado. © 2026 Sanamente Madre.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
